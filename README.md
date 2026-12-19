@@ -38,7 +38,7 @@ Se refleja en la portada, la navegación, el pie, el título de la pestaña y el
 ### 2. Contacto y datos regulatorios
 
 ```js
-  email: "ibarradario725@gmail.com",
+  email: "tucorreo@tudominio.mx",
   phone: "+52 33 0000 0000",
   whatsapp: "523300000000",    // sin +, sin espacios
   nom: "NOM-0000-CRT",         // te lo da tu maquiladora
