@@ -50,7 +50,11 @@
   /* ── Datos de contacto desde BRAND ── */
   function wireBrand() {
     const subject = encodeURIComponent(`${BRAND.name} — información para el canal`);
-    $("#mailBtn").href  = `mailto:${BRAND.email}?subject=${subject}`;
+    /* Si BRAND.email está vacío, el botón de correo y el dato del pie desaparecen */
+    const hayCorreo = Boolean(BRAND.email);
+    $("#mailBtn").hidden = !hayCorreo;
+    $("#fMail").hidden   = !hayCorreo;
+    if (hayCorreo) $("#mailBtn").href = `mailto:${BRAND.email}?subject=${subject}`;
     $("#waBtn").href    = `https://wa.me/${BRAND.whatsapp}`;
     $("#fMail").textContent  = BRAND.email;
     $("#fPhone").textContent = BRAND.phone;

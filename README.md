@@ -38,7 +38,7 @@ Se refleja en la portada, la navegación, el pie, el título de la pestaña y el
 ### 2. Contacto y datos regulatorios
 
 ```js
-  email: "tucorreo@tudominio.mx",
+  email: "",                       // vacio = el boton de correo no aparece
   phone: "+52 33 0000 0000",
   whatsapp: "523300000000",    // sin +, sin espacios
   nom: "NOM-0000-CRT",         // te lo da tu maquiladora

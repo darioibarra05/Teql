@@ -14,7 +14,7 @@ const BRAND = {
   founded: "2026",       // el año que da origen al nombre
 
   /* ── Contacto ── */
-  email: "hola@linaje59.mx",
+  email: "",                       // vacio = el boton de correo no aparece
   phone: "+52 33 1006 3458",
   whatsapp: "523310063458",        // sin +, sin espacios
 
