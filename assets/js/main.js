@@ -17,9 +17,13 @@
     const t = I18N[lang];
     document.documentElement.lang = lang;
 
+    /* Si el texto está vacío en content.js, el elemento desaparece.
+       Así puedes borrar cualquier línea sin que quede un hueco. */
     $$("[data-i18n]").forEach(el => {
       const v = t[el.dataset.i18n];
-      if (v) el.textContent = v;
+      const host = el.closest("blockquote") || el;
+      if (v) { el.textContent = v; host.hidden = false; }
+      else if (v === "") { el.textContent = ""; host.hidden = true; }
     });
 
     $$("[data-brand]").forEach(el => (el.textContent = BRAND.name));

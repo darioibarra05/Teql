@@ -15,8 +15,8 @@ const BRAND = {
 
   /* ── Contacto ── */
   email: "hola@linaje59.mx",
-  phone: "+52 33 0000 0000",
-  whatsapp: "523300000000",        // sin +, sin espacios
+  phone: "+52 33 1006 3458",
+  whatsapp: "523310063458",        // sin +, sin espacios
 
   /* ── Datos regulatorios (te los da tu maquiladora) ── */
   nom: "NOM-0000-CRT",
@@ -73,10 +73,10 @@ const I18N = {
     "bot.lead": "En el blanco no te puedes esconder. Sin barrica no hay dónde tapar un agave inmaduro ni una fermentación apurada.",
     "bot.tasting": "En nariz: agave cocido, cítrico, tierra húmeda. En boca: pimienta blanca, mineral, un dulzor corto que no empalaga. Final limpio y largo.",
 
-    "house.eyebrow": "Quién lo hace",
-    "house.title": "Tercera generación",
-    "house.quote": "No vendo algo que yo no me tomaría.",
-    "house.body": "Soy agavero de familia. Lo primero me enseñó que una planta tarda siete años y que no se puede apurar. Lo segundo me enseñó a medir, calibrar y documentar en vez de adivinar. Este tequila es lo que pasa cuando esas dos cosas trabajan juntas sobre la tierra que sembró mi abuelo.",
+    "house.eyebrow": "",
+    "house.title": "Conocimiento de mano a mano",
+    "house.quote": "",
+    "house.body": "",
 
     "cta.eyebrow": "Para el canal",
     "cta.title": "Restaurantes, hoteles y barras",
@@ -159,10 +159,10 @@ const I18N = {
     "bot.lead": "Blanco hides nothing. With no barrel, there's nowhere to bury an unripe agave or a rushed fermentation.",
     "bot.tasting": "Nose: cooked agave, citrus, wet earth. Palate: white pepper, mineral, a brief sweetness that doesn't cloy. Clean, long finish.",
 
-    "house.eyebrow": "Who makes it",
-    "house.title": "Third generation",
-    "house.quote": "I don't sell what I wouldn't drink myself.",
-    "house.body": "I'm a third-generation agave farmer. The first taught me a plant takes seven years and cannot be hurried. The second taught me to measure, calibrate and document instead of guess. This tequila is what happens when those two work together on the land my grandfather planted.",
+    "house.eyebrow": "",
+    "house.title": "Knowledge passed hand to hand",
+    "house.quote": "",
+    "house.body": "",
 
     "cta.eyebrow": "For the trade",
     "cta.title": "Restaurants, hotels and bars",
